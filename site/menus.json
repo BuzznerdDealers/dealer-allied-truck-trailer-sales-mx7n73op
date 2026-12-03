@@ -57,25 +57,61 @@
     },
     {
       "id": "footer",
-      "name": "Footer menu",
+      "name": "Footer \u2014 Inventory",
       "items": [
         {
-          "id": "f-inventory",
-          "label": "Inventory",
+          "id": "f-trucks",
+          "label": "Trucks",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory?category=trucks"
         },
         {
-          "id": "f-about",
-          "label": "About",
+          "id": "f-trailers",
+          "label": "Trailers",
+          "type": "inventory",
+          "ref": "inventory?category=trailers"
+        },
+        {
+          "id": "f-machinery",
+          "label": "Machinery",
+          "type": "inventory",
+          "ref": "inventory?category=machinery"
+        },
+        {
+          "id": "f-rental",
+          "label": "Rental",
+          "type": "inventory",
+          "ref": "inventory?condition=rental"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "Footer \u2014 Company",
+      "items": [
+        {
+          "id": "c-sell-my-truck",
+          "label": "Sell My Truck",
           "type": "url",
-          "url": "/about"
+          "url": "/sell-my-truck"
         },
         {
-          "id": "f-contact",
+          "id": "c-finance",
+          "label": "Finance",
+          "type": "url",
+          "url": "/finance"
+        },
+        {
+          "id": "c-contact",
           "label": "Contact",
           "type": "url",
           "url": "/contact"
+        },
+        {
+          "id": "c-about",
+          "label": "About",
+          "type": "url",
+          "url": "/about"
         }
       ]
     },
