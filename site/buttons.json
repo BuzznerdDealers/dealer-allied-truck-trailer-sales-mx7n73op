@@ -51,7 +51,7 @@
     "id": "email-us",
     "label": "Email Us",
     "url": "mailto:jfsellers21@hotmail.com",
-    "style": "secondary",
+    "style": "primary",
     "intent": "email-us",
     "active": true
   },
