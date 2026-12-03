@@ -16,7 +16,7 @@
     "style": "primary",
     "intent": "get-quote",
     "newTab": false,
-    "active": true
+    "active": false
   },
   {
     "id": "book-service",
