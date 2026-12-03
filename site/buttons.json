@@ -49,7 +49,7 @@
   },
   {
     "id": "email-us",
-    "label": "Email us",
+    "label": "Email Us",
     "url": "mailto:jfsellers21@hotmail.com",
     "style": "secondary",
     "intent": "email-us",
