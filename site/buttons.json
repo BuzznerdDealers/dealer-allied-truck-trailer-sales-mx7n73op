@@ -53,5 +53,14 @@
     "style": "secondary",
     "intent": "email-us",
     "active": true
+  },
+  {
+    "id": "view-on-google-maps",
+    "label": "View on Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=2804%20US%20Highway%20220%20Madison%2C%20NC%2027025",
+    "style": "secondary",
+    "intent": "get-directions",
+    "newTab": true,
+    "active": true
   }
 ]
