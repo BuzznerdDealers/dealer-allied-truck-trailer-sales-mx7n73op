@@ -45,5 +45,13 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "email-us",
+    "label": "Email us",
+    "url": "",
+    "style": "secondary",
+    "intent": "email-us",
+    "active": true
   }
 ]
