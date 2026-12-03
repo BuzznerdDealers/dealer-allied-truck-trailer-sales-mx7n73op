@@ -1,0 +1,128 @@
+{
+  "version": 2,
+  "id": "contact-footer",
+  "name": "Contact Us footer",
+  "css": "/* Contact Us footer band. Navy + dark red, Playfair for the title and Montserrat\n   for the details, as in the dealer's reference. Colours are set once here. */\n.bz-section-contact-footer {\n  --cf-navy: #191970;\n  --cf-red: #8b0000;\n  --cf-text: #333333;\n  background: #fff;\n  padding: 29px 16px 25px;\n  text-align: center;\n}\n.bz-section-contact-footer .bz-section { padding-block: 0; }\n.bz-section-contact-footer .bz-block { padding-block: 0; }\n\n/* Title: a star either side, a dark-red rule beneath. */\n.bz-section-contact-footer [data-bz-node$=\"cf-title\"] {\n  display: flex;\n  justify-content: center;\n  width: fit-content;\n  max-width: 100%;\n  margin: 0 auto;\n}\n.bz-section-contact-footer [data-bz-node$=\"cf-title\"] .bz-container { max-width: none; padding: 0; }\n.bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2 {\n  display: grid;\n  grid-template-columns: 36px 1fr 36px;\n  align-items: center;\n  text-align: center;\n  margin: 0;\n  padding: 0 12px 12px;\n  width: 545px;\n  max-width: 100%;\n  font: 900 45px/1.2 \"Playfair Display\", Georgia, \"Times New Roman\", serif;\n  letter-spacing: 0.093em;\n  text-transform: uppercase;\n  color: var(--cf-navy);\n  border-bottom: 4px solid var(--cf-red);\n}\n.bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2::before,\n.bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2::after {\n  content: \"\\2605\";\n  flex: none;\n  font: 400 42.5px/1 Arial, \"Segoe UI Symbol\", sans-serif;\n  letter-spacing: 0;\n  color: var(--cf-red);\n}\n.bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2::before { transform: translate(-3px, 5px); }\n.bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2::after { transform: translate(-9px, 5px); }\n\n/* Each contact: navy caps label, grey detail beneath. */\n.bz-section-contact-footer [data-bz-node^=\"cf-label\"] h3 {\n  margin: 0;\n  font: 700 19px/23px Montserrat, \"Helvetica Neue\", Arial, sans-serif;\n  letter-spacing: 0.1em;\n  text-transform: uppercase;\n  color: var(--cf-navy);\n}\n.bz-section-contact-footer [data-bz-node^=\"cf-value\"] .bz-text { max-width: none; margin: 0; }\n.bz-section-contact-footer [data-bz-node^=\"cf-value\"] p {\n  margin: 0;\n  font: 300 20px/24px Montserrat, \"Helvetica Neue\", Arial, sans-serif;\n  letter-spacing: 0.05em;\n  color: var(--cf-text);\n  white-space: pre-line;\n}\n.bz-section-contact-footer [data-bz-node^=\"cf-value\"] a { color: inherit; text-decoration: none; }\n.bz-section-contact-footer [data-bz-node^=\"cf-value\"] a:hover { color: var(--cf-red); text-decoration: underline; }\n.bz-section-contact-footer [data-bz-node^=\"cf-item\"] { padding: 0 0 47px; }\n.bz-section-contact-footer [data-bz-node^=\"cf-item\"]:last-child { padding-bottom: 0; }\n.bz-section-contact-footer [data-bz-node=\"cf-list\"] { margin-top: 11px; }\n.bz-section-contact-footer [data-bz-node^=\"cf-item\"] + [data-bz-node^=\"cf-item\"],\n.bz-section-contact-footer .bz-col + .bz-col { margin-top: 0; }\n\n@media (max-width: 640px) {\n  .bz-section-contact-footer { padding: 28px 16px 18px; }\n  .bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2 { grid-template-columns: 26px 1fr 26px; width: 100%; font-size: 25px; letter-spacing: 0.05em; white-space: nowrap; padding: 0 4px 8px; }\n  .bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2::before,\n  .bz-section-contact-footer [data-bz-node$=\"cf-title\"] h2::after { font-size: 24px; transform: none; }\n  .bz-section-contact-footer [data-bz-node^=\"cf-label\"] h3 { font-size: 16px; }\n  .bz-section-contact-footer [data-bz-node^=\"cf-value\"] p { font-size: 16px; }\n}\n",
+  "props": [
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading",
+      "default": "Contact Us"
+    },
+    {
+      "key": "contacts",
+      "type": "list",
+      "label": "Contacts",
+      "default": [
+        {
+          "label": "Jeff Sellers",
+          "value": "(336) 552-7401"
+        },
+        {
+          "label": "Jimmy Grefenstette",
+          "value": "(336) 520-3080"
+        },
+        {
+          "label": "Fax",
+          "value": "(336) 427-4156"
+        },
+        {
+          "label": "Address",
+          "value": "2804 US HWY 220 South\nMadison, NC 27025"
+        }
+      ],
+      "fields": [
+        {
+          "key": "label",
+          "type": "text",
+          "label": "Label"
+        },
+        {
+          "key": "value",
+          "type": "textarea",
+          "label": "Details (one line per row)"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cf",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "cf-head-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "cf-head-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "cf-title",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{heading}}",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cf-list",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "cf-item",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "repeat": "contacts"
+              },
+              "children": [
+                {
+                  "id": "cf-label",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{label}}",
+                    "headingLevel": 3,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "cf-value",
+                  "type": "text",
+                  "props": {
+                    "text": "{{value}}",
+                    "align": "center",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
