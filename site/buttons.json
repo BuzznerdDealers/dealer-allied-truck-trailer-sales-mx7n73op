@@ -30,12 +30,13 @@
   },
   {
     "id": "call-us",
-    "label": "Call us",
-    "url": "tel:+15551234567",
-    "style": "secondary",
+    "label": "Call Us",
+    "url": "tel:+13365527401",
+    "style": "primary",
     "intent": "call-dealer",
     "newTab": false,
-    "active": true
+    "active": true,
+    "formId": null
   },
   {
     "id": "about-us",
