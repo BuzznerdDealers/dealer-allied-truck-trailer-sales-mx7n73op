@@ -24,7 +24,7 @@
           "background": "paper",
           "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/89/digital-camo.webp",
           "backgroundSize": "cover",
-          "backgroundPosition": "top left",
+          "backgroundPosition": "top right",
           "backgroundRepeat": "no-repeat"
         }
       },
