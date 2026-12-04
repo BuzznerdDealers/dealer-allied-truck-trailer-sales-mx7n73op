@@ -8,9 +8,9 @@
         {
           "id": "home",
           "label": "Home",
-          "type": "url",
-          "ref": null,
-          "url": "www.alliedtruckandtrailersales.com",
+          "type": "page",
+          "ref": "home",
+          "url": null,
           "newTab": false,
           "icon": null,
           "children": [],
@@ -21,7 +21,7 @@
           "label": "Inventory",
           "type": "url",
           "ref": null,
-          "url": "www.alliedtruckandtrailersales.com/inventory/?/listings/for-sale/trucks/27?DSCompanyID=9552&settingsCRMID=359447",
+          "url": "/inventory",
           "newTab": false,
           "icon": null,
           "children": []
@@ -31,7 +31,7 @@
           "label": "About",
           "type": "url",
           "ref": null,
-          "url": "www.alliedtruckandtrailersales.com/about.htm",
+          "url": "/about",
           "newTab": false,
           "icon": null,
           "children": [
