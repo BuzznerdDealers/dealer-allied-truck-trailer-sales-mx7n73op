@@ -9,7 +9,7 @@
   "storefrontOrigin": "https://allied-truck-trailer-sales.buzznerdrv.com",
   "storefrontPrefix": "store",
   "logo": "/logo.svg",
-  "favicon": "/favicon.svg",
+  "favicon": "https://vendure.buzznerdrv.com/assets/source/f8/allied-favicon.ico",
   "analytics": {
     "loaderUrl": null,
     "loaderVersion": null
