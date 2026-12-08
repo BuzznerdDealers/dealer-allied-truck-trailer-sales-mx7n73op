@@ -40,7 +40,7 @@
           "label": "Rental",
           "type": "url",
           "ref": null,
-          "url": "inventory?condition=rental",
+          "url": "/store/rentals?condition=rental",
           "newTab": false,
           "icon": null,
           "children": []
