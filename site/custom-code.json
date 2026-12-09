@@ -5,6 +5,6 @@
   "bodyStart": "",
   "beforeFooter": "",
   "bodyEnd": "",
-  "css": ".right {\n    display: none !important;\n}\nbutton.card-cta.quiet {\n    background: #111c3a !important;\n    color: #fff !important;\n    text-transform: capitalize;\n}",
+  "css": ".right {\n    display: none !important;\n}\n",
   "js": ""
 }
