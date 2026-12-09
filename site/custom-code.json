@@ -2,9 +2,9 @@
   "version": 1,
   "headStart": "",
   "headEnd": "",
-  "bodyStart": "#view-plp .resulthead .right {\n    display: none !important;\n}",
+  "bodyStart": "",
   "beforeFooter": "",
   "bodyEnd": "",
-  "css": "#view-plp .resulthead .right {\n    display: none !important;\n}",
+  "css": "",
   "js": ""
 }
