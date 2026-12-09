@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "headStart": "",
+  "headEnd": "",
+  "bodyStart": "",
+  "beforeFooter": "",
+  "bodyEnd": "",
+  "css": ".right {\n    display: none !important;\n}",
+  "js": ""
+}
