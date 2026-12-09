@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "headStart": "",
+  "headEnd": "",
+  "bodyStart": "",
+  "beforeFooter": "",
+  "bodyEnd": "",
+  "css": "#view-plp .resulthead .right {\n    display: none !important;\n}",
+  "js": ""
+}
