@@ -45,7 +45,7 @@
     "style": "link",
     "intent": "about",
     "newTab": false,
-    "active": true
+    "active": false
   },
   {
     "id": "email-us",
