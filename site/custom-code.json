@@ -2,7 +2,7 @@
   "version": 1,
   "headStart": "",
   "headEnd": "",
-  "bodyStart": "",
+  "bodyStart": "#view-plp .resulthead .right {\n    display: none !important;\n}",
   "beforeFooter": "",
   "bodyEnd": "",
   "css": "#view-plp .resulthead .right {\n    display: none !important;\n}",
