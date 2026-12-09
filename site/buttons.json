@@ -6,7 +6,7 @@
     "style": "primary",
     "intent": "browse-inventory",
     "newTab": false,
-    "active": true
+    "active": false
   },
   {
     "id": "request-quote",
