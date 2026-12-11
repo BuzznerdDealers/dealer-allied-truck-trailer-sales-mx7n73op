@@ -45,5 +45,13 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "eamil-us",
+    "label": "Eamil Us",
+    "url": "mailto:jfsellers21@hotmail.com",
+    "style": "primary",
+    "intent": "eamil-us",
+    "active": true
   }
 ]
