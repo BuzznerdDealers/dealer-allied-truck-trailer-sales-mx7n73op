@@ -53,5 +53,14 @@
     "style": "primary",
     "intent": "eamil-us",
     "active": true
+  },
+  {
+    "id": "check-availability",
+    "label": "Check Availability",
+    "url": null,
+    "style": "primary",
+    "intent": "check-availability",
+    "active": true,
+    "formId": "check-availability"
   }
 ]
