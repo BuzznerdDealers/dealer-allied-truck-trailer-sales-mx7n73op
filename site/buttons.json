@@ -30,9 +30,9 @@
   },
   {
     "id": "call-us",
-    "label": "Call us",
+    "label": "Call Us",
     "url": "tel:+15551234567",
-    "style": "secondary",
+    "style": "primary",
     "intent": "call-dealer",
     "newTab": false,
     "active": true
